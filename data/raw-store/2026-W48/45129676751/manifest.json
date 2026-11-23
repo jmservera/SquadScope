@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-11-23T07:20:00.625381Z",
+  "files": [
+    {
+      "artifact_id": "14797448283",
+      "head_sha": "b24466cbf52656544f13a45ace2fb9a792ec16af",
+      "original_path": "data/raw/2026-W48-external-news.json",
+      "sha256": "b450e6c3b289d3a27ce5440f89e7c229a121b8ddd79893b4b7425ef174fcd9f1",
+      "size_bytes": 66700,
+      "source_run_id": "45129676751",
+      "stored_path": "data/raw-store/2026-W48/45129676751/files/data/raw/2026-W48-external-news.json",
+      "week": "2026-W48"
+    },
+    {
+      "artifact_id": "14797448283",
+      "head_sha": "b24466cbf52656544f13a45ace2fb9a792ec16af",
+      "original_path": "data/raw/2026-W48.json",
+      "sha256": "54ad024a03c0034d8963615c6d577b813ed0479c7a1445f3b8a89311b608e895",
+      "size_bytes": 521964,
+      "source_run_id": "45129676751",
+      "stored_path": "data/raw-store/2026-W48/45129676751/files/data/raw/2026-W48.json",
+      "week": "2026-W48"
+    }
+  ],
+  "schema_version": "raw_store_v1",
+  "source_artifact": {
+    "head_sha": "b24466cbf52656544f13a45ace2fb9a792ec16af",
+    "id": "14797448283",
+    "name": "raw-data",
+    "retention_days": 90
+  },
+  "source_run_id": "45129676751",
+  "week": "2026-W48"
+}
