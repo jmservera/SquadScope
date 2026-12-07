@@ -1,0 +1,1858 @@
+{
+  "schema_version": 2,
+  "week": "2026-W50",
+  "source": "external_news",
+  "crawled_at": "2026-12-07T07:49:32.875449Z",
+  "crawl_window": {
+    "since": "2026-11-30T00:00:00Z",
+    "until": "2026-12-07T00:00:00Z"
+  },
+  "articles": [
+    {
+      "source": "techcrunch",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published_at": "2026-12-06T21:42:49Z",
+      "categories": [
+        "AI",
+        "Startups",
+        "vibe coding"
+      ],
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "github_links": [],
+      "entities": [
+        "Vibe",
+        "Anything",
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published_at": "2026-12-06T21:03:40Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Media & Entertainment",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "summary": "This was probably inevitable.",
+      "github_links": [],
+      "entities": [
+        "SNL",
+        "Jensen",
+        "Huang",
+        "Senate"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published_at": "2026-12-06T20:29:22Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "github_links": [],
+      "entities": [
+        "Attorney",
+        "General",
+        "Todd",
+        "Blanche",
+        "Nvidia"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "published_at": "2026-12-06T17:05:00Z",
+      "categories": [
+        "Transportation",
+        "hyundai",
+        "zoox",
+        "Motional",
+        "techcrunch mobility"
+      ],
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "github_links": [],
+      "entities": [
+        "TechCrunch",
+        "Mobility",
+        "Motional",
+        "CEO",
+        "Zoox",
+        "AI",
+        "Hyundai"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published_at": "2026-12-06T16:32:36Z",
+      "categories": [
+        "AI",
+        "Media & Entertainment",
+        "Startups"
+      ],
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "github_links": [],
+      "entities": [
+        "Pangram",
+        "CEO",
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "published_at": "2026-12-06T16:00:00Z",
+      "categories": [
+        "Media & Entertainment",
+        "Apps",
+        "Spotify",
+        "Tinder",
+        "apple music",
+        "Waymo"
+      ],
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "github_links": [],
+      "entities": [
+        "Done",
+        "Spotify",
+        "Wrapped",
+        "Meet"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published_at": "2026-12-05T20:22:40Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Security",
+        "Anthropic",
+        "OpenAI",
+        "rsa"
+      ],
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "github_links": [],
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_at": "2026-12-05T18:51:03Z",
+      "categories": [
+        "AI",
+        "Media & Entertainment",
+        "YouTube"
+      ],
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "github_links": [],
+      "entities": [
+        "YouTube",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "published_at": "2026-12-05T17:00:00Z",
+      "categories": [
+        "Hardware",
+        "Gadgets",
+        "hardware"
+      ],
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "github_links": [],
+      "entities": [
+        "XGIMI",
+        "Elfin",
+        "Flip",
+        "Impressive"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published_at": "2026-12-05T16:45:11Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "github_links": [],
+      "entities": [
+        "Jensen",
+        "Huang"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "published_at": "2026-12-05T16:15:00Z",
+      "categories": [
+        "Hardware",
+        "Pebble",
+        "AI agents"
+      ],
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "github_links": [],
+      "entities": [
+        "Pebble",
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "published_at": "2026-12-05T15:18:36Z",
+      "categories": [
+        "Apps",
+        "TC",
+        "iphone apps",
+        "iPhone Duo"
+      ],
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "github_links": [],
+      "entities": [
+        "Duo"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published_at": "2026-12-05T01:29:08Z",
+      "categories": [
+        "TC",
+        "AI",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "github_links": [],
+      "entities": [
+        "SEC",
+        "Nvidia",
+        "Huang"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published_at": "2026-12-05T00:14:47Z",
+      "categories": [
+        "TC",
+        "AI",
+        "OpenAI"
+      ],
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "github_links": [],
+      "entities": [
+        "OpenAI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "published_at": "2026-12-04T22:22:13Z",
+      "categories": [
+        "Apps",
+        "Social",
+        "yo"
+      ],
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "github_links": [],
+      "entities": [
+        "Yo"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published_at": "2026-12-04T22:07:35Z",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "Hardware"
+      ],
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "github_links": [],
+      "entities": [
+        "TSMC",
+        "Arizona"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published_at": "2026-12-04T21:02:42Z",
+      "categories": [
+        "AI"
+      ],
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "github_links": [],
+      "entities": [
+        "OpenAI",
+        "Apollo",
+        "Research"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "published_at": "2026-12-04T20:51:06Z",
+      "categories": [
+        "Government & Policy",
+        "Startups",
+        "Venture",
+        "tiger global"
+      ],
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "github_links": [],
+      "entities": [
+        "India",
+        "Tiger",
+        "Global"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published_at": "2026-12-04T18:52:15Z",
+      "categories": [
+        "AI",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "github_links": [],
+      "entities": [
+        "Jensen",
+        "Huang",
+        "Nvidia"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published_at": "2026-12-04T15:30:06Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Ash",
+        "Physical",
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "published_at": "2026-12-04T14:29:53Z",
+      "categories": [
+        "Apps",
+        "Amazon",
+        "Exclusive",
+        "goodreads",
+        "Layoffs"
+      ],
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "github_links": [],
+      "entities": [
+        "Amazon",
+        "Goodreads"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "published_at": "2026-12-04T13:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download",
+        "Air",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "published_at": "2026-12-04T10:00:00Z",
+      "categories": [
+        "Space",
+        "App"
+      ],
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
+      "github_links": [],
+      "entities": [
+        "Air",
+        "Earth"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "published_at": "2026-12-04T10:00:00Z",
+      "categories": [
+        "Biotechnology and health",
+        "App",
+        "The Checkup"
+      ],
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+      "github_links": [],
+      "entities": [
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published_at": "2026-12-04T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Welcome",
+        "Qwen",
+        "Cutting"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "published_at": "2026-12-03T23:53:06Z",
+      "categories": [
+        "AI Infrastructure",
+        "Networking",
+        "AI Factory",
+        "GPU",
+        "GPU Computing",
+        "GTC 2026",
+        "NVIDIA Blackwell"
+      ],
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Gilad",
+        "Shainer",
+        "Network",
+        "Connects",
+        "Racks",
+        "Servers",
+        "One",
+        "Computer"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "published_at": "2026-12-03T23:41:53Z",
+      "categories": [
+        "Corporate",
+        "AI Factory",
+        "Energy",
+        "Events",
+        "GTC 2026"
+      ],
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "Light",
+        "Switch",
+        "Dimmer",
+        "NVIDIA",
+        "Vladimir",
+        "Troy",
+        "Warren",
+        "Barkley",
+        "Data",
+        "Centers",
+        "Work",
+        "Grid"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "published_at": "2026-12-03T17:43:50Z",
+      "categories": [
+        "AI Infrastructure",
+        "GTC 2026",
+        "Quantum Computing"
+      ],
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Sam",
+        "Stanwyck",
+        "Super",
+        "Intelligence",
+        "Simulation",
+        "Error",
+        "Correction",
+        "Breakthroughs",
+        "Accelerate",
+        "Quantum",
+        "Timeline"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "published_at": "2026-12-03T16:00:33Z",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "AI for Good",
+        "GTC 2026",
+        "Healthcare and Life Sciences",
+        "Science"
+      ],
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, global director of healthcare and life sciences [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Rory",
+        "Kelleher",
+        "Healthcare",
+        "AI",
+        "Agents",
+        "Head",
+        "Bedside",
+        "Bench"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published_at": "2026-12-03T15:55:32Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Molmo",
+        "Bringing"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "published_at": "2026-12-03T14:00:00Z",
+      "categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "github_links": [],
+      "entities": [
+        "Building",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "published_at": "2026-12-03T14:00:00Z",
+      "categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "github_links": [],
+      "entities": [
+        "Rethinking",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "published_at": "2026-12-03T13:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published_at": "2026-12-03T05:01:31Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "VisionPsy2",
+        "Pushing",
+        "Sub",
+        "Frontier",
+        "Device",
+        "VLMs"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "published_at": "2026-12-02T21:58:18Z",
+      "categories": [
+        "Research",
+        "Supercomputing",
+        "Agentic AI",
+        "Events",
+        "GTC 2026",
+        "Open Source",
+        "Quantum Computing"
+      ],
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "Matters",
+        "Doing",
+        "US",
+        "Department",
+        "Energy",
+        "Gil",
+        "NVIDIA",
+        "Ian",
+        "Buck",
+        "Genesis",
+        "Mission",
+        "Year"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published_at": "2026-12-02T18:30:34Z",
+      "categories": [
+        "Security",
+        "Application security",
+        "application security"
+      ],
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "github_links": [],
+      "entities": [
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "published_at": "2026-12-02T17:01:00Z",
+      "categories": [
+        "Climate change and energy",
+        "App",
+        "Summary",
+        "The Spark"
+      ],
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are&#8230;",
+      "github_links": [],
+      "entities": [],
+      "relevance_score": 0.0,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published_at": "2026-12-02T15:06:47Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "EVA",
+        "Bench",
+        "Multilingual",
+        "English",
+        "Scores",
+        "Don",
+        "Tell",
+        "You"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "published_at": "2026-12-02T13:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download",
+        "Nvidia"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "published_at": "2026-12-02T10:00:00Z",
+      "categories": [
+        "Roundtables",
+        "Subscriber-Only Stories"
+      ],
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+      "github_links": [],
+      "entities": [
+        "Roundtables",
+        "Working",
+        "Changing"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "published_at": "2026-12-02T01:19:00Z",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "AI Factory",
+        "Cosmos",
+        "CUDA-X",
+        "Energy",
+        "GTC 2026",
+        "NVIDIA Isaac Sim",
+        "Omniverse",
+        "Physical AI",
+        "Robotics"
+      ],
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Rev",
+        "Lebaredian",
+        "America",
+        "Factory",
+        "Comeback",
+        "Pairs",
+        "Humans",
+        "Machines"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "published_at": "2026-12-02T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Voice",
+        "Code",
+        "Bench",
+        "Open",
+        "ASR",
+        "Leaderboard"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "published_at": "2026-12-01T23:13:57Z",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "Artificial Intelligence",
+        "Cosmos",
+        "Cybersecurity",
+        "Events",
+        "GTC 2026",
+        "Isaac",
+        "Nemotron",
+        "NVIDIA Earth-2",
+        "NVIDIA NeMo",
+        "Open Source"
+      ],
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Kari",
+        "Briski",
+        "Open",
+        "Models",
+        "Driving",
+        "Fundamental",
+        "Shift",
+        "Developing",
+        "Building",
+        "Software"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "published_at": "2026-12-01T22:23:50Z",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Agentic AI",
+        "Cybersecurity",
+        "GTC 2026",
+        "Open Source",
+        "OpenShell"
+      ],
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Justin",
+        "Boitano",
+        "Building",
+        "Technology",
+        "Foundation",
+        "Safe",
+        "Secure",
+        "Agents"
+      ],
+      "relevance_score": 0.8,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "published_at": "2026-12-01T22:12:59Z",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Hardware",
+        "Agentic AI",
+        "AI Factory",
+        "CUDA",
+        "Events",
+        "GTC 2026",
+        "Inference",
+        "NVIDIA Rubin",
+        "NVIDIA Vera"
+      ],
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Ian",
+        "Buck",
+        "America",
+        "SI",
+        "Infrastructure",
+        "Being",
+        "Built",
+        "Home",
+        "Headed",
+        "Orbit"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "published_at": "2026-12-01T18:00:22Z",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Hardware",
+        "Robotics",
+        "Software",
+        "Agentic AI",
+        "CUDA-X",
+        "Isaac",
+        "NVIDIA Vera",
+        "NVIDIA Vera Rubin",
+        "Open Source",
+        "Physical AI"
+      ],
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "AWS",
+        "Bring",
+        "Vera",
+        "Rubin",
+        "General",
+        "Availability",
+        "Amazon",
+        "EC2",
+        "Advancing",
+        "Agentic",
+        "Physical",
+        "AI"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Harness",
+        "Engineering",
+        "Through",
+        "Configuration",
+        "VAKRA",
+        "Taught",
+        "CUGA"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "published_at": "2026-12-01T15:00:00Z",
+      "categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "github_links": [],
+      "entities": [
+        "Building"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "published_at": "2026-12-01T10:00:52Z",
+      "categories": [
+        "AI",
+        "6G",
+        "AI-RAN",
+        "GTC 2026",
+        "Open Source",
+        "Physical AI",
+        "Telecommunications"
+      ],
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Advances",
+        "Wireless",
+        "Networks",
+        "Platforms",
+        "Physical",
+        "AI"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "published_at": "2026-12-01T10:00:47Z",
+      "categories": [
+        "Accelerated Analytics",
+        "AI",
+        "Agentic AI",
+        "Artificial Intelligence",
+        "Climate",
+        "Customer Stories",
+        "GTC 2026",
+        "Inception",
+        "Jetson",
+        "Omniverse",
+        "Open Source",
+        "Physical AI",
+        "Science"
+      ],
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "GeoNeMo",
+        "Helps",
+        "Developers",
+        "Build",
+        "Agents",
+        "Speed",
+        "Geospatial",
+        "Intelligence",
+        "Earth",
+        "Orbit"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "published_at": "2026-12-01T10:00:31Z",
+      "categories": [
+        "Research",
+        "Software",
+        "CUDA-X",
+        "Energy",
+        "GTC 2026",
+        "Omniverse"
+      ],
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Expands",
+        "Genesis",
+        "Mission",
+        "Work",
+        "Fusion",
+        "Technology",
+        "Advance",
+        "Discovery",
+        "Energy",
+        "Sources"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "published_at": "2026-12-01T10:00:26Z",
+      "categories": [
+        "AI",
+        "Robotics",
+        "Agentic AI",
+        "AI for Good",
+        "Cosmos",
+        "GTC 2026",
+        "Healthcare and Life Sciences",
+        "Nemotron",
+        "Physical AI",
+        "Public Sector"
+      ],
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "Patients",
+        "Move",
+        "Closer",
+        "Better",
+        "Treatments",
+        "NVIDIA",
+        "Healthcare",
+        "Leaders",
+        "Speed",
+        "Research"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "published_at": "2026-12-01T10:00:08Z",
+      "categories": [
+        "Robotics",
+        "Agriculture and Food",
+        "Artificial Intelligence",
+        "Cosmos",
+        "Customer Stories",
+        "GTC 2026",
+        "Industrial and Manufacturing",
+        "Isaac",
+        "Jetson",
+        "NVIDIA Halos",
+        "NVIDIA Holoscan",
+        "Omniverse",
+        "Open Source",
+        "Physical AI",
+        "Simulation and Design"
+      ],
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "Factory",
+        "Floors",
+        "Farm",
+        "Fields",
+        "Robots",
+        "Take",
+        "Heavy",
+        "Lifting",
+        "NVIDIA",
+        "Technologies"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "published_at": "2026-12-01T10:00:05Z",
+      "categories": [
+        "AI",
+        "Artificial Intelligence",
+        "Customer Stories",
+        "Events",
+        "GTC 2026",
+        "Industrial and Manufacturing",
+        "Physical AI",
+        "Simulation"
+      ],
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "America",
+        "Industrial",
+        "Expansion",
+        "Accelerates",
+        "NVIDIA",
+        "Partners",
+        "Supporting",
+        "Chip",
+        "Production",
+        "Jobs",
+        "Local",
+        "Suppliers"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "published_at": "2026-12-01T10:00:04Z",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "Cybersecurity",
+        "NVIDIA NIM",
+        "Open Source",
+        "Trustworthy AI"
+      ],
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]",
+      "github_links": [
+        "https://github.com/NVIDIA/model-risk-bench",
+        "https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance"
+      ],
+      "entities": [
+        "NVIDIA",
+        "Announces",
+        "Model",
+        "Risk",
+        "Bench",
+        "Help",
+        "Identify",
+        "Mitigate",
+        "Safety",
+        "Risks"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "published_at": "2026-12-01T10:00:02Z",
+      "categories": [
+        "AI Infrastructure",
+        "Research",
+        "Supercomputing",
+        "CUDA",
+        "GTC 2026",
+        "Quantum Computing"
+      ],
+      "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers.  Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "NVIDIA",
+        "Strengthens",
+        "US",
+        "Quantum",
+        "Leadership",
+        "Groq",
+        "LPX",
+        "Breakthrough",
+        "Error",
+        "Correction"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "State",
+        "Open",
+        "Source",
+        "Hugging",
+        "Face",
+        "Fall"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "published_at": "2026-11-30T17:30:00Z",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "GitHub Copilot code review"
+      ],
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "github_links": [],
+      "entities": [
+        "Inside",
+        "GitHub",
+        "Copilot"
+      ],
+      "relevance_score": 0.8,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "published_at": "2026-11-30T16:00:00Z",
+      "categories": [
+        "Security",
+        "Vulnerability research",
+        "GitHub Security Lab",
+        "open source security",
+        "private vulnerability reporting",
+        "repository security advisories",
+        "security research",
+        "supply chain security",
+        "vulnerability disclosure"
+      ],
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.\nThe post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+      "github_links": [],
+      "entities": [
+        "Private",
+        "GitHub"
+      ],
+      "relevance_score": 0.8,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Granite",
+        "Docling",
+        "V2",
+        "Compact",
+        "Vision",
+        "Language",
+        "Models",
+        "End",
+        "Document",
+        "Conversion"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "AutoFA",
+        "Towards",
+        "Targeted",
+        "AI",
+        "Improvement"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published_at": "2026-11-30T11:16:32Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Edge",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    }
+  ],
+  "metadata": {
+    "run_id": "47774233092",
+    "source_count": 5,
+    "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+    "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+    "sources_requested": [
+      "github_blog",
+      "hugging_face_blog",
+      "mit_technology_review",
+      "nvidia_blog",
+      "techcrunch"
+    ],
+    "sources_succeeded": [
+      "github_blog",
+      "hugging_face_blog",
+      "mit_technology_review",
+      "nvidia_blog",
+      "techcrunch"
+    ],
+    "sources_failed": [],
+    "source_status": [
+      {
+        "source": "github_blog",
+        "host": "github.blog",
+        "started_at": "2026-12-07T07:49:32.884187Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 3,
+        "relevant_articles": 3,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-07T07:49:33.053163Z",
+        "duration_seconds": 0.169
+      },
+      {
+        "source": "hugging_face_blog",
+        "host": "huggingface.co",
+        "started_at": "2026-12-07T07:49:32.883186Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 11,
+        "relevant_articles": 1,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-07T07:49:33.281330Z",
+        "duration_seconds": 0.398
+      },
+      {
+        "source": "mit_technology_review",
+        "host": "www.technologyreview.com",
+        "started_at": "2026-12-07T07:49:32.883603Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 10,
+        "relevant_articles": 2,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-07T07:49:33.318638Z",
+        "duration_seconds": 0.435
+      },
+      {
+        "source": "nvidia_blog",
+        "host": "blogs.nvidia.com",
+        "started_at": "2026-12-07T07:49:32.882762Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 18,
+        "relevant_articles": 14,
+        "github_links_found": 2,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-07T07:49:33.178914Z",
+        "duration_seconds": 0.296
+      },
+      {
+        "source": "techcrunch",
+        "host": "techcrunch.com",
+        "started_at": "2026-12-07T07:49:32.882149Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 20,
+        "relevant_articles": 7,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-07T07:49:32.969685Z",
+        "duration_seconds": 0.088
+      }
+    ],
+    "source_reuse_summary": [
+      {
+        "source": "github_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "hugging_face_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "mit_technology_review",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "nvidia_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "techcrunch",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      }
+    ],
+    "source_artifact_provenance": [
+      {
+        "source_id": "github_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W50-external-news.json",
+        "original_run_id": "47774233092",
+        "original_crawled_at": "2026-12-07T07:49:32.875449Z",
+        "evaluated_at": "2026-12-07T07:49:32.875449Z",
+        "date": "2026-12-07",
+        "week": "2026-W50",
+        "crawl_window": {
+          "since": "2026-11-30T00:00:00Z",
+          "until": "2026-12-07T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "6a71e93ed5667bade7d10ad3c4462648a424749a60087a2fbab61df2f3f3401b",
+        "content_checksum": "27fad2265b166ab2fcf091845a67b0be320529a593c3cd3ab352705d700420e8",
+        "reasons": []
+      },
+      {
+        "source_id": "hugging_face_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W50-external-news.json",
+        "original_run_id": "47774233092",
+        "original_crawled_at": "2026-12-07T07:49:32.875449Z",
+        "evaluated_at": "2026-12-07T07:49:32.875449Z",
+        "date": "2026-12-07",
+        "week": "2026-W50",
+        "crawl_window": {
+          "since": "2026-11-30T00:00:00Z",
+          "until": "2026-12-07T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "6a71e93ed5667bade7d10ad3c4462648a424749a60087a2fbab61df2f3f3401b",
+        "content_checksum": "a4b08460ea3aa02193836bba90514b06afc6fd3e3efab5bd5c8efb63f695afbc",
+        "reasons": []
+      },
+      {
+        "source_id": "mit_technology_review",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W50-external-news.json",
+        "original_run_id": "47774233092",
+        "original_crawled_at": "2026-12-07T07:49:32.875449Z",
+        "evaluated_at": "2026-12-07T07:49:32.875449Z",
+        "date": "2026-12-07",
+        "week": "2026-W50",
+        "crawl_window": {
+          "since": "2026-11-30T00:00:00Z",
+          "until": "2026-12-07T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "6a71e93ed5667bade7d10ad3c4462648a424749a60087a2fbab61df2f3f3401b",
+        "content_checksum": "2e7f2a1bf967e11112629c67fa57261998ff65e27c278a10d8b4292849ea60bd",
+        "reasons": []
+      },
+      {
+        "source_id": "nvidia_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W50-external-news.json",
+        "original_run_id": "47774233092",
+        "original_crawled_at": "2026-12-07T07:49:32.875449Z",
+        "evaluated_at": "2026-12-07T07:49:32.875449Z",
+        "date": "2026-12-07",
+        "week": "2026-W50",
+        "crawl_window": {
+          "since": "2026-11-30T00:00:00Z",
+          "until": "2026-12-07T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "6a71e93ed5667bade7d10ad3c4462648a424749a60087a2fbab61df2f3f3401b",
+        "content_checksum": "f927bb594eada1df1ba3d370c614358358b52fc9571c5ea36419fffe83a37037",
+        "reasons": []
+      },
+      {
+        "source_id": "techcrunch",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W50-external-news.json",
+        "original_run_id": "47774233092",
+        "original_crawled_at": "2026-12-07T07:49:32.875449Z",
+        "evaluated_at": "2026-12-07T07:49:32.875449Z",
+        "date": "2026-12-07",
+        "week": "2026-W50",
+        "crawl_window": {
+          "since": "2026-11-30T00:00:00Z",
+          "until": "2026-12-07T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "6a71e93ed5667bade7d10ad3c4462648a424749a60087a2fbab61df2f3f3401b",
+        "content_checksum": "e449d487573a60552fcb61212c103191078a0f3a59bb7fdec81d1c64dff26a44",
+        "reasons": []
+      }
+    ],
+    "sources_with_articles": {
+      "github_blog": 3,
+      "hugging_face_blog": 11,
+      "mit_technology_review": 10,
+      "nvidia_blog": 18,
+      "techcrunch": 20
+    },
+    "total_articles": 62,
+    "relevant_articles": 27,
+    "github_links_found": 2,
+    "dedupe_count": 0,
+    "errors": [],
+    "artifact_checksum": "ccf36b832d3092c932f3a6756221678cda5282c183b3983dd32e2990309cd208",
+    "same_day_reuse": "not_reused",
+    "source_refresh_policy": "reuse-same-day",
+    "source_reuse_decisions": [
+      {
+        "source": "github_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "hugging_face_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "mit_technology_review",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "nvidia_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "techcrunch",
+        "decision": "refresh",
+        "reasons": []
+      }
+    ],
+    "crawler_code_sha": "bf098e5f1a01d6cd3bbcda3f235f7265fbeeac22e1d064a19a330e463509ad10"
+  }
+}
