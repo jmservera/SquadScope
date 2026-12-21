@@ -1,0 +1,1329 @@
+{
+  "schema_version": 2,
+  "week": "2026-W52",
+  "source": "external_news",
+  "crawled_at": "2026-12-21T05:15:50.598786Z",
+  "crawl_window": {
+    "since": "2026-12-14T00:00:00Z",
+    "until": "2026-12-21T00:00:00Z"
+  },
+  "articles": [
+    {
+      "source": "techcrunch",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published_at": "2026-12-20T21:48:42Z",
+      "categories": [
+        "AI",
+        "Media & Entertainment"
+      ],
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "github_links": [],
+      "entities": [
+        "Dune",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-20T21:05:06Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "elizabeth warren"
+      ],
+      "summary": "The House could take up the bill on Monday.",
+      "github_links": [],
+      "entities": [
+        "US",
+        "Senate"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "published_at": "2026-12-20T18:34:00Z",
+      "categories": [
+        "TC",
+        "Hardware"
+      ],
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "github_links": [],
+      "entities": [],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_at": "2026-12-20T17:26:34Z",
+      "categories": [
+        "AI",
+        "Media & Entertainment",
+        "ai safety",
+        "Saturday night live"
+      ],
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "github_links": [],
+      "entities": [
+        "Chalamet",
+        "SNL",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "published_at": "2026-12-20T17:05:00Z",
+      "categories": [
+        "Transportation",
+        "techcrunch mobility",
+        "kodiak ai"
+      ],
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "github_links": [],
+      "entities": [
+        "TechCrunch",
+        "Mobility"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published_at": "2026-12-20T16:10:00Z",
+      "categories": [
+        "TC",
+        "Venture",
+        "AI"
+      ],
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "github_links": [],
+      "entities": [
+        "Martin",
+        "Casado",
+        "AI",
+        "Westworld"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "published_at": "2026-12-19T21:26:42Z",
+      "categories": [
+        "Government & Policy",
+        "kathy hochul",
+        "new york city"
+      ],
+      "summary": "NYC passed a separate ban on December 12.",
+      "github_links": [],
+      "entities": [
+        "Kathy",
+        "Hochul",
+        "NYC"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_at": "2026-12-19T20:43:28Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "FAA"
+      ],
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "github_links": [],
+      "entities": [
+        "FAA",
+        "AI"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published_at": "2026-12-19T20:05:57Z",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Anthropic",
+        "Claude"
+      ],
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "github_links": [],
+      "entities": [
+        "Anthropic",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published_at": "2026-12-19T18:00:00Z",
+      "categories": [
+        "Hardware",
+        "Gadgets",
+        "ebooks",
+        "ereader",
+        "Reviews",
+        "product reviews",
+        "xteink"
+      ],
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "github_links": [],
+      "entities": [
+        "Xteink",
+        "X4",
+        "Classic"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "published_at": "2026-12-19T17:23:18Z",
+      "categories": [
+        "Gadgets",
+        "Hardware",
+        "Traveling"
+      ],
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "github_links": [],
+      "entities": [],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published_at": "2026-12-19T02:45:00Z",
+      "categories": [
+        "Security",
+        "cybersecurity",
+        "data breaches",
+        "national security"
+      ],
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "github_links": [],
+      "entities": [
+        "Cybersecurity"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "published_at": "2026-12-19T01:10:18Z",
+      "categories": [
+        "Biotech & Health",
+        "Colossal Biosciences"
+      ],
+      "summary": "The dire wolf story is coming apart.",
+      "github_links": [],
+      "entities": [
+        "Colossal"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27Z",
+      "categories": [
+        "AI",
+        "Security",
+        "TC",
+        "Venture",
+        "a16z"
+      ],
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "github_links": [],
+      "entities": [
+        "Martin",
+        "Casado",
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "published_at": "2026-12-18T22:30:13Z",
+      "categories": [
+        "Venture",
+        "Sequoia Capital"
+      ],
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "github_links": [],
+      "entities": [
+        "Sequoia",
+        "UC"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44Z",
+      "categories": [
+        "AI",
+        "Electronic Frontier Foundation",
+        "Google"
+      ],
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "github_links": [],
+      "entities": [
+        "EFF",
+        "Google",
+        "AI",
+        "Search"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26Z",
+      "categories": [
+        "AI",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "jpmorgan",
+        "wall street",
+        "Wells Fargo"
+      ],
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "github_links": [],
+      "entities": [
+        "Anthropic",
+        "AI",
+        "Wall",
+        "Street"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "published_at": "2026-12-18T19:29:10Z",
+      "categories": [
+        "Startups",
+        "Startup Battlefield 200",
+        "StrictlyVC Mountain View",
+        "TechCrunch Disrupt",
+        "TechCrunch Founder Summit"
+      ],
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "github_links": [],
+      "entities": [
+        "TechCrunch",
+        "Austin",
+        "Miami",
+        "NYC",
+        "Disrupt"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "techcrunch",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "published_at": "2026-12-18T17:04:15Z",
+      "categories": [
+        "Biotech & Health",
+        "Security",
+        "cyberattacks",
+        "healthcare",
+        "security"
+      ],
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "github_links": [],
+      "entities": [
+        "AdvancedMD"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "techcrunch"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published_at": "2026-12-18T16:00:00Z",
+      "categories": [
+        "Security",
+        "GitHub Security Lab",
+        "CodeQL"
+      ],
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "github_links": [
+        "https://github.com/Exiv2/exiv2",
+        "https://github.com/pypi/warehouse",
+        "https://github.com/GitHubSecurityLab/CodeQL-Community-Packs",
+        "https://github.com/trailofbits/codeql-queries",
+        "https://github.com/github/vscode-codeql-starter",
+        "https://github.com/openapistack/openapi-backend",
+        "https://github.com/openapistack/openapi-backend-codeql",
+        "https://github.com/github/gh-codeql"
+      ],
+      "entities": [
+        "Adding",
+        "CodeQL",
+        "Code",
+        "Scanning"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "published_at": "2026-12-18T13:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download",
+        "Changing",
+        "Hollywood"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published_at": "2026-12-18T10:00:00Z",
+      "categories": [
+        "Climate change and energy",
+        "App"
+      ],
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+      "github_links": [
+        "https://github.com/hausfath/datacenter-methane"
+      ],
+      "entities": [],
+      "relevance_score": 0.6,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "published_at": "2026-12-18T10:00:00Z",
+      "categories": [
+        "Biotechnology and health",
+        "App",
+        "Summary",
+        "The Checkup"
+      ],
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
+      "github_links": [],
+      "entities": [],
+      "relevance_score": 0.0,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published_at": "2026-12-18T05:00:13Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Arabic",
+        "ASR",
+        "NVIDIA",
+        "Nemotron",
+        "Transcribe",
+        "Prompt",
+        "Language",
+        "Matters"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Qwen4",
+        "LoRA"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published_at": "2026-12-17T23:34:10Z",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "AI",
+        "AI models",
+        "code review",
+        "automation"
+      ],
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "github_links": [
+        "https://github.com/events/github-copilot-day",
+        "https://github.com/microsoft/copilot-sdk",
+        "https://github.com/copilot/customize",
+        "https://github.com/skills/idea-to-merge-with-the-copilot-app"
+      ],
+      "entities": [
+        "GitHub",
+        "Copilot",
+        "Fusion",
+        "Day"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_at": "2026-12-17T19:24:18Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Adding",
+        "Molmo"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "published_at": "2026-12-17T18:30:17Z",
+      "categories": [
+        "Biotechnology and health",
+        "App",
+        "Summary"
+      ],
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+      "github_links": [],
+      "entities": [
+        "Longevity",
+        "One"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published_at": "2026-12-17T17:52:43Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Granite",
+        "Switch",
+        "Augmenting",
+        "Frontier",
+        "Models"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published_at": "2026-12-17T17:00:35Z",
+      "categories": [
+        "Robotics",
+        "Agentic AI",
+        "Into the Omniverse",
+        "NVIDIA Isaac Sim",
+        "Omniverse",
+        "OpenUSD",
+        "Physical AI",
+        "Simulation"
+      ],
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
+      "github_links": [
+        "https://github.com/Pizzaman213/microduck-choir",
+        "https://github.com/1200cc/isaacsim_extensions",
+        "https://github.com/newton-physics/newton",
+        "https://github.com/NVIDIA-Omniverse/kit-usd-agents",
+        "https://github.com/NVIDIA-Omniverse/ovrtx",
+        "https://github.com/NVIDIA-Omniverse/ovnewton",
+        "https://github.com/NVIDIA-Omniverse/ovstage",
+        "https://github.com/NVIDIA-Omniverse/ovstream",
+        "https://github.com/sparsha-2011/physical-ai-learning-journey",
+        "https://github.com/mlaflecheCAD/robotic-arm-ride",
+        "https://github.com/nvidia-omniverse/ovstage",
+        "https://github.com/nvidia-omniverse/ovrtx",
+        "https://github.com/NVIDIA-Omniverse/ovxr",
+        "https://github.com/NVIDIA-Omniverse/PhysX",
+        "https://github.com/perfectproducts/ovxr_simready_physx_demo",
+        "https://github.com/maziyarpanahi/ai-demos",
+        "https://github.com/nscrdev/nscr-houdini-mcp",
+        "https://github.com/NVIDIA-omniverse/ovui",
+        "https://github.com/nvidia/simready-foundation",
+        "https://github.com/NVIDIA/skills",
+        "https://github.com/NVIDIA-Omniverse/usd-content-agents"
+      ],
+      "entities": [
+        "Omniverse",
+        "Developers",
+        "Turn",
+        "Ideas",
+        "Simulations",
+        "Frontier",
+        "AI",
+        "Agents"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "published_at": "2026-12-17T13:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download",
+        "AI",
+        "China"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "published_at": "2026-12-17T11:00:00Z",
+      "categories": [
+        "Climate change and energy",
+        "App",
+        "Summary",
+        "The Spark"
+      ],
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+      "github_links": [],
+      "entities": [
+        "China"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published_at": "2026-12-17T09:40:09Z",
+      "categories": [
+        "Artificial intelligence",
+        "2026 Year in Review",
+        "App",
+        "Summary"
+      ],
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "github_links": [],
+      "entities": [
+        "AI"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published_at": "2026-12-17T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "SmolSwarm"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published_at": "2026-12-17T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Mapping",
+        "AI",
+        "Evaluation",
+        "Ecosystem",
+        "Expertise",
+        "Access",
+        "Openness"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published_at": "2026-12-16T17:31:44Z",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "VS Code",
+        "AI agents"
+      ],
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "github_links": [
+        "https://github.com/github/plugin-marketplace-starter",
+        "https://github.com/github/evals-action",
+        "https://github.com/github/evals"
+      ],
+      "entities": [
+        "GitHub",
+        "Copilot"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "published_at": "2026-12-16T14:10:00Z",
+      "categories": [
+        "The Download"
+      ],
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+      "github_links": [],
+      "entities": [
+        "Download",
+        "AI",
+        "Work"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "published_at": "2026-12-16T14:00:00Z",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "Summary"
+      ],
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+      "github_links": [],
+      "entities": [
+        "Bots"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "mit_technology_review",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "published_at": "2026-12-16T13:30:00Z",
+      "categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "github_links": [],
+      "entities": [
+        "Modernizing",
+        "AI"
+      ],
+      "relevance_score": 0.6,
+      "sources": [
+        "mit_technology_review"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published_at": "2026-12-16T12:20:44Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Hugging",
+        "Face",
+        "Memo",
+        "Series"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published_at": "2026-12-16T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Faster",
+        "Correct",
+        "Everywhere"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "github_blog",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published_at": "2026-12-15T16:00:00Z",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "sustainability"
+      ],
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "github_links": [],
+      "entities": [
+        "GitHub",
+        "Copilot",
+        "Fusion"
+      ],
+      "relevance_score": 0.8,
+      "sources": [
+        "github_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Ash",
+        "GB",
+        "Jetson"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "2026-12-15T15:13:08Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Building",
+        "Robust",
+        "Domain",
+        "Adapted",
+        "Tabular",
+        "Foundation",
+        "Models"
+      ],
+      "relevance_score": 0.4,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "2026-12-15T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Phonon",
+        "Text",
+        "Speech",
+        "MB"
+      ],
+      "relevance_score": 0.2,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "hugging_face_blog",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published_at": "2026-12-15T00:00:00Z",
+      "categories": [],
+      "summary": "",
+      "github_links": [],
+      "entities": [
+        "Introducing",
+        "Diffusers.js"
+      ],
+      "relevance_score": 0.0,
+      "sources": [
+        "hugging_face_blog"
+      ]
+    },
+    {
+      "source": "nvidia_blog",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published_at": "2026-12-14T17:00:57Z",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "Artificial Intelligence",
+        "Inference",
+        "Nemotron",
+        "Nemotron Labs",
+        "NVIDIA NeMo",
+        "Open Source"
+      ],
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
+      "github_links": [],
+      "entities": [
+        "Companies",
+        "Invest",
+        "AI",
+        "Models",
+        "Keep",
+        "Getting",
+        "Better"
+      ],
+      "relevance_score": 1.0,
+      "sources": [
+        "nvidia_blog"
+      ]
+    }
+  ],
+  "metadata": {
+    "run_id": "50733129831",
+    "source_count": 5,
+    "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+    "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+    "sources_requested": [
+      "github_blog",
+      "hugging_face_blog",
+      "mit_technology_review",
+      "nvidia_blog",
+      "techcrunch"
+    ],
+    "sources_succeeded": [
+      "github_blog",
+      "hugging_face_blog",
+      "mit_technology_review",
+      "nvidia_blog",
+      "techcrunch"
+    ],
+    "sources_failed": [],
+    "source_status": [
+      {
+        "source": "github_blog",
+        "host": "github.blog",
+        "started_at": "2026-12-21T05:15:50.614920Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 4,
+        "relevant_articles": 4,
+        "github_links_found": 15,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-21T05:15:51.003290Z",
+        "duration_seconds": 0.388
+      },
+      {
+        "source": "hugging_face_blog",
+        "host": "huggingface.co",
+        "started_at": "2026-12-21T05:15:50.613794Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 12,
+        "relevant_articles": 1,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-21T05:15:50.770122Z",
+        "duration_seconds": 0.156
+      },
+      {
+        "source": "mit_technology_review",
+        "host": "www.technologyreview.com",
+        "started_at": "2026-12-21T05:15:50.614142Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 10,
+        "relevant_articles": 2,
+        "github_links_found": 1,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-21T05:15:50.756276Z",
+        "duration_seconds": 0.142
+      },
+      {
+        "source": "nvidia_blog",
+        "host": "blogs.nvidia.com",
+        "started_at": "2026-12-21T05:15:50.613309Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 2,
+        "relevant_articles": 2,
+        "github_links_found": 21,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-21T05:15:50.979491Z",
+        "duration_seconds": 0.366
+      },
+      {
+        "source": "techcrunch",
+        "host": "techcrunch.com",
+        "started_at": "2026-12-21T05:15:50.612627Z",
+        "timeout_seconds": 15,
+        "attempts": 1,
+        "total_articles": 19,
+        "relevant_articles": 3,
+        "github_links_found": 0,
+        "success": true,
+        "error_class": "",
+        "error_message": "",
+        "ended_at": "2026-12-21T05:15:50.782985Z",
+        "duration_seconds": 0.17
+      }
+    ],
+    "source_reuse_summary": [
+      {
+        "source": "github_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "hugging_face_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "mit_technology_review",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "nvidia_blog",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      },
+      {
+        "source": "techcrunch",
+        "action": "refreshed",
+        "reused": false,
+        "refreshed": true,
+        "reasons": []
+      }
+    ],
+    "source_artifact_provenance": [
+      {
+        "source_id": "github_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W52-external-news.json",
+        "original_run_id": "50733129831",
+        "original_crawled_at": "2026-12-21T05:15:50.598786Z",
+        "evaluated_at": "2026-12-21T05:15:50.598786Z",
+        "date": "2026-12-21",
+        "week": "2026-W52",
+        "crawl_window": {
+          "since": "2026-12-14T00:00:00Z",
+          "until": "2026-12-21T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "f560ab18cfb18509d8ccdc4de1e5ce79517e23c0833b0b635abcbe29aa21c7a9",
+        "content_checksum": "9a31d1fa85e47e324d35b69178bacae63bd7555bb76204992cb7341ba8d274ca",
+        "reasons": []
+      },
+      {
+        "source_id": "hugging_face_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W52-external-news.json",
+        "original_run_id": "50733129831",
+        "original_crawled_at": "2026-12-21T05:15:50.598786Z",
+        "evaluated_at": "2026-12-21T05:15:50.598786Z",
+        "date": "2026-12-21",
+        "week": "2026-W52",
+        "crawl_window": {
+          "since": "2026-12-14T00:00:00Z",
+          "until": "2026-12-21T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "f560ab18cfb18509d8ccdc4de1e5ce79517e23c0833b0b635abcbe29aa21c7a9",
+        "content_checksum": "5bda2e9d4f765f037e074baa10c6f05454d2da3319b2e7f31ae9698739204242",
+        "reasons": []
+      },
+      {
+        "source_id": "mit_technology_review",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W52-external-news.json",
+        "original_run_id": "50733129831",
+        "original_crawled_at": "2026-12-21T05:15:50.598786Z",
+        "evaluated_at": "2026-12-21T05:15:50.598786Z",
+        "date": "2026-12-21",
+        "week": "2026-W52",
+        "crawl_window": {
+          "since": "2026-12-14T00:00:00Z",
+          "until": "2026-12-21T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "f560ab18cfb18509d8ccdc4de1e5ce79517e23c0833b0b635abcbe29aa21c7a9",
+        "content_checksum": "1583ad46c46bf29d9564b4e68669652f75699b2c2140d5a610b4cc68ed09d592",
+        "reasons": []
+      },
+      {
+        "source_id": "nvidia_blog",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W52-external-news.json",
+        "original_run_id": "50733129831",
+        "original_crawled_at": "2026-12-21T05:15:50.598786Z",
+        "evaluated_at": "2026-12-21T05:15:50.598786Z",
+        "date": "2026-12-21",
+        "week": "2026-W52",
+        "crawl_window": {
+          "since": "2026-12-14T00:00:00Z",
+          "until": "2026-12-21T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "f560ab18cfb18509d8ccdc4de1e5ce79517e23c0833b0b635abcbe29aa21c7a9",
+        "content_checksum": "8bf186998ab2c6f46bab85c7f2b56a6e2ba16b27c2c13c1a3552d08f116a7a83",
+        "reasons": []
+      },
+      {
+        "source_id": "techcrunch",
+        "action": "refreshed",
+        "artifact_path": "data/raw/2026-W52-external-news.json",
+        "original_run_id": "50733129831",
+        "original_crawled_at": "2026-12-21T05:15:50.598786Z",
+        "evaluated_at": "2026-12-21T05:15:50.598786Z",
+        "date": "2026-12-21",
+        "week": "2026-W52",
+        "crawl_window": {
+          "since": "2026-12-14T00:00:00Z",
+          "until": "2026-12-21T00:00:00Z"
+        },
+        "source_config_checksum": "181ab609bc9c3ba3273dec222afe66e1877b6c65151f8dd81bfdafd0ec5b197f",
+        "schema_checksum": "9e41c155fe80733dcd357087bb668ecf695ea2d2be0b0eb564d10fda1907be1b",
+        "artifact_checksum": "f560ab18cfb18509d8ccdc4de1e5ce79517e23c0833b0b635abcbe29aa21c7a9",
+        "content_checksum": "9727b3fd36e3d1ba89385179a5272fa3908aa76567ef72ca3207ec2774cf6353",
+        "reasons": []
+      }
+    ],
+    "sources_with_articles": {
+      "github_blog": 4,
+      "hugging_face_blog": 12,
+      "mit_technology_review": 10,
+      "nvidia_blog": 2,
+      "techcrunch": 19
+    },
+    "total_articles": 47,
+    "relevant_articles": 12,
+    "github_links_found": 37,
+    "dedupe_count": 0,
+    "errors": [],
+    "artifact_checksum": "afa526182063d3c77e3c5e0d4e96c6501e38c26018a59e9607a4e8019cb97d55",
+    "same_day_reuse": "not_reused",
+    "source_refresh_policy": "reuse-same-day",
+    "source_reuse_decisions": [
+      {
+        "source": "github_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "hugging_face_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "mit_technology_review",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "nvidia_blog",
+        "decision": "refresh",
+        "reasons": []
+      },
+      {
+        "source": "techcrunch",
+        "decision": "refresh",
+        "reasons": []
+      }
+    ],
+    "crawler_code_sha": "bf098e5f1a01d6cd3bbcda3f235f7265fbeeac22e1d064a19a330e463509ad10"
+  }
+}
